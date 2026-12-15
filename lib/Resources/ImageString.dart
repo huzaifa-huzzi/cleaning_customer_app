@@ -1,0 +1,12 @@
+
+
+class ImageString{
+
+   /// Onboarding
+  static const String picOne = 'Assets/Images/Pic1.png';
+  static const String picTwo = 'Assets/Images/Pic2.png';
+  static const String picThree = 'Assets/Images/Pic3.png';
+
+
+
+}
