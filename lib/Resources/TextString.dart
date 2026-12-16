@@ -8,13 +8,11 @@ class TextString {
   static const String titleOne = 'Discover Trusted Local Cleaning Professionals';
   static const String descOne =
       'Discover local cleaning professionals ready to make your home shine.';
-
   static const String tagTwo = '02/03';
   static const String subTitleTwo = 'FLEXIBLE PRICING';
   static const String titleTwo = 'Set Your Own Cleaning Price';
   static const String descTwo =
       'Choose your budget and receive offers from cleaners willing to take your job.';
-
   static const String tagThree = '03/03';
   static const String subTitleThree = 'SIMPLE & SECURE BOOKING';
   static const String titleThree = 'Book Your Cleaner With Confidence';
@@ -22,6 +20,23 @@ class TextString {
       'Choose your preferred cleaner, schedule your service and enjoy a spotless home.';
   static const String nextButton = 'Next';
   static const String getStartedButton = 'Get Started';
+
+  /// Authentication
+  static const String loginTitle = "Welcome Back";
+  static const String loginSubtitle = "Log in to manage your cleaning work.";
+  static const String emailLabel = "Email Address";
+  static const String emailHint = "Enter Your Email Address";
+  static const String passwordLabel = "Password";
+  static const String passwordHint = "Enter your password";
+  static const String forgetPasswordLink = "Forget Password";
+  static const String rememberMe = "Remember me";
+  static const String loginButton = "Login";
+  static const String dontHaveAccount = "Don't have an account? ";
+  static const String createAccountButtonSecond = "Create Account";
+  static const String forgotPasswordTitle = "Forgot Password?";
+  static const String forgotPasswordSubtitle =
+      "Enter your registered mobile number to receive a verification code.";
+  static const String forgotPasswordButton = "Forgot Password";
 
 
 

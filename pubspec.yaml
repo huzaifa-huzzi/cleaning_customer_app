@@ -58,4 +58,5 @@ flutter:
   assets:
     - Assets/icons/
     - Assets/Images/
+    - Assets/Images/Auth/
 

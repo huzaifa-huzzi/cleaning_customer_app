@@ -1,5 +1,7 @@
+import 'package:cleaning_customer_app/Resources/Routes.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
+import 'package:go_router/go_router.dart';
 
 class OnboardingController extends GetxController {
   final PageController pageController = PageController();
@@ -16,7 +18,7 @@ class OnboardingController extends GetxController {
         curve: Curves.easeInOut,
       );
     } else {
-
+      context.push(Routes.login);
     }
   }
 
