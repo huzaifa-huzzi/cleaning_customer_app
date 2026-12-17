@@ -14,6 +14,15 @@ class AuthenticationController extends GetxController {
     isPasswordHidden.value = !isPasswordHidden.value;
   }
 
+  final List<TextEditingController> otpControllers = List.generate(
+    6,
+        (_) => TextEditingController(),
+  );
+  final List<FocusNode> otpFocusNodes = List.generate(
+    6,
+        (_) => FocusNode(),
+  );
+
   final TextEditingController forgotPasswordEmailController = TextEditingController();
   @override
   void onClose() {

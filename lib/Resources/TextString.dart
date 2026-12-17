@@ -37,6 +37,12 @@ class TextString {
   static const String forgotPasswordSubtitle =
       "Enter your registered mobile number to receive a verification code.";
   static const String forgotPasswordButton = "Forgot Password";
+  static const String verifyNumberTitle = "Verify Your Number";
+  static const String verifyNumberSubtitlePrefix = "We've sent a verification code to ";
+  static const String enterOtpLabel = "Enter 6-digit code";
+  static const String resendPrompt = "Didn't receive the code? ";
+  static const String resendTimer = "Resend in 00:30";
+  static const String verifyNumberButton = "Verify Number";
 
 
 

@@ -2,6 +2,7 @@ import 'package:cleaning_customer_app/Authentication/AuthenticationController.da
 import 'package:cleaning_customer_app/Authentication/ReusableWidget/AuthButton.dart';
 import 'package:cleaning_customer_app/Resources/Colors.dart';
 import 'package:cleaning_customer_app/Resources/ImageString.dart';
+import 'package:cleaning_customer_app/Resources/Routes.dart';
 import 'package:cleaning_customer_app/Resources/TextString.dart';
 import 'package:flutter/material.dart';
 import 'package:get/get.dart';
@@ -145,6 +146,7 @@ class _ForgotPasswordState extends State<ForgotPassword> {
                           text: TextString.forgotPasswordButton,
                           isTablet: isTablet,
                           onPressed: () {
+                            context.push(Routes.verifyNumber);
                           },
                         ),
                       ),

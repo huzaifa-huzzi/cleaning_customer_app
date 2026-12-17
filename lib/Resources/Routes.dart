@@ -1,5 +1,6 @@
 import 'package:cleaning_customer_app/Authentication/ForgotPassword/ForgotPassword.dart';
 import 'package:cleaning_customer_app/Authentication/Login/Login.dart';
+import 'package:cleaning_customer_app/Authentication/VerifyNumber.dart';
 import 'package:cleaning_customer_app/Onboarding/OnboardingScreen.dart';
 import 'package:flutter/material.dart';
 import 'package:go_router/go_router.dart';
@@ -9,6 +10,7 @@ class Routes {
   static const String onboarding = '/onboarding';
   static const String login = '/login';
   static const String forgotPassword = '/forgotPassword';
+  static const String verifyNumber = '/VerifyNumber';
 
 
 
@@ -29,6 +31,11 @@ class Routes {
         path: forgotPassword,
         name: 'forgotPassword',
         builder: (BuildContext context, GoRouterState state) => const ForgotPassword(),
+      ),
+      GoRoute(
+        path: verifyNumber,
+        name: 'verifyNumber',
+        builder: (BuildContext context, GoRouterState state) => const VerifyNumber(),
       ),
 
     ],
