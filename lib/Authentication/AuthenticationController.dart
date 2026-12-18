@@ -7,11 +7,19 @@ class AuthenticationController extends GetxController {
   final TextEditingController emailController = TextEditingController();
   final TextEditingController passwordController = TextEditingController();
 
+  final TextEditingController newPasswordController = TextEditingController();
+  final TextEditingController confirmPasswordController = TextEditingController();
+
   final RxBool isPasswordHidden = true.obs;
   final RxBool rememberMe = false.obs;
+  final RxBool isConfirmPasswordHidden = true.obs;
 
   void togglePasswordVisibility() {
     isPasswordHidden.value = !isPasswordHidden.value;
+  }
+
+  void toggleConfirmPasswordVisibility() {
+    isConfirmPasswordHidden.value = !isConfirmPasswordHidden.value;
   }
 
   final List<TextEditingController> otpControllers = List.generate(

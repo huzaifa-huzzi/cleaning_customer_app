@@ -1,3 +1,4 @@
+import 'package:cleaning_customer_app/Authentication/CreatePassword/CreatePassword.dart';
 import 'package:cleaning_customer_app/Authentication/ForgotPassword/ForgotPassword.dart';
 import 'package:cleaning_customer_app/Authentication/Login/Login.dart';
 import 'package:cleaning_customer_app/Authentication/VerifyNumber.dart';
@@ -11,6 +12,7 @@ class Routes {
   static const String login = '/login';
   static const String forgotPassword = '/forgotPassword';
   static const String verifyNumber = '/VerifyNumber';
+  static const String createPassword = '/createPassword';
 
 
 
@@ -36,6 +38,11 @@ class Routes {
         path: verifyNumber,
         name: 'verifyNumber',
         builder: (BuildContext context, GoRouterState state) => const VerifyNumber(),
+      ),
+      GoRoute(
+        path: createPassword,
+        name: 'createPassword',
+        builder: (BuildContext context, GoRouterState state) => const CreatePassword(),
       ),
 
     ],

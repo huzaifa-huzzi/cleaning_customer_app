@@ -8,6 +8,7 @@ class ImageString{
   static const String picThree = 'Assets/Images/Pic3.png';
   /// Auth
   static const String  LoginPicSecond = 'Assets/Images/Auth/LoginPicSecond.png';
+  static const String  loginDialogPic = 'Assets/Images/Auth/LoginDialogPic.png';
 
 
 

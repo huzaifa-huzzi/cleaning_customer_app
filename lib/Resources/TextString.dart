@@ -43,6 +43,17 @@ class TextString {
   static const String resendPrompt = "Didn't receive the code? ";
   static const String resendTimer = "Resend in 00:30";
   static const String verifyNumberButton = "Verify Number";
+  static const String createNewPasswordTitle = "Create New Password";
+  static const String createNewPasswordSubtitle =
+      "Choose a strong password to keep your account secure.";
+  static const String newPasswordLabel = "New Password";
+  static const String newPasswordHint = "Enter new password";
+  static const String confirmPasswordLabel = "Confirm Password";
+  static const String confirmPasswordHint = "Re-enter new password";
+  static const String passwordSecurityHint =
+      "Use a strong password that meets the app's security requirements.";
+  static const String resetPasswordButton = "Reset Password";
+  static const String backToLoginButton = "Back to Login";
 
 
 

@@ -203,6 +203,7 @@ class _VerifyNumberState extends State<VerifyNumber> {
                           text: TextString.verifyNumberButton,
                           isTablet: isTablet,
                           onPressed: () {
+                            context.push(Routes.createPassword);
                           },
                         ),
                       ),
