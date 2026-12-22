@@ -54,6 +54,33 @@ class TextString {
       "Use a strong password that meets the app's security requirements.";
   static const String resetPasswordButton = "Reset Password";
   static const String backToLoginButton = "Back to Login";
+  static const String signupOnboardingStep = '01 / 02';
+  static const String signupOnboardingTitle = 'A Cleaner Home Starts Here';
+  static const String signupOnboardingSubtitle =
+      'Discover local cleaning professionals ready to make your home shine.';
+  static const String createAccountButton = 'Create Account';
+  static const String alreadyHaveAccount = 'Already have an account? ';
+  static const String loginLink = 'Login';
+  static const String signupStepTwo = '02 / 02';
+  static const String signupTitle = 'Start Your Cleaning Journey';
+  static const String signupSubtitle =
+      'Create an account to discover cleaning jobs and grow your income.';
+  static const String fullNameLabel = 'Full Name';
+  static const String fullNameHint = 'Enter Your Full Name';
+  static const String signupEmailLabel = 'Email Address';
+  static const String signupEmailHint = 'Enter Your Email Address';
+  static const String signupPasswordHint = 'Create a Strong Password';
+  static const String passwordRuleHelper =
+      'Use at least 8 characters, including a number and a letter.';
+  static const String agreeToPrefix = 'I agree to the ';
+  static const String termsAndPrivacy = 'Terms and Privacy Policy.';
+  static const String loginLinkShort = 'Log in';
+  static const String continueWithGoogle = 'Continue with Google';
+  static const String continueWithApple = 'Continue with Apple';
+  static const String accountCreatedTitle = 'Account Created\nSuccessfully';
+  static const String accountCreatedSubtitle =
+      "You're ready to find your local cleaning professional.";
+  static const String continueToHomeButton = 'Continue to Home';
 
 
 

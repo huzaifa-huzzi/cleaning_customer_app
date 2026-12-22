@@ -1,6 +1,8 @@
 import 'package:cleaning_customer_app/Authentication/CreatePassword/CreatePassword.dart';
 import 'package:cleaning_customer_app/Authentication/ForgotPassword/ForgotPassword.dart';
 import 'package:cleaning_customer_app/Authentication/Login/Login.dart';
+import 'package:cleaning_customer_app/Authentication/Signup/SignupMainScreen.dart';
+import 'package:cleaning_customer_app/Authentication/Signup/SignupOnboarding.dart';
 import 'package:cleaning_customer_app/Authentication/VerifyNumber.dart';
 import 'package:cleaning_customer_app/Onboarding/OnboardingScreen.dart';
 import 'package:flutter/material.dart';
@@ -13,6 +15,8 @@ class Routes {
   static const String forgotPassword = '/forgotPassword';
   static const String verifyNumber = '/VerifyNumber';
   static const String createPassword = '/createPassword';
+  static const String signupOnboarding = '/signupOnboarding';
+  static const String signupMainScreen = '/signupMainScreen';
 
 
 
@@ -44,6 +48,17 @@ class Routes {
         name: 'createPassword',
         builder: (BuildContext context, GoRouterState state) => const CreatePassword(),
       ),
+      GoRoute(
+        path: signupOnboarding,
+        name: 'signupOnboarding',
+        builder: (BuildContext context, GoRouterState state) => const SignupOnboarding(),
+      ),
+      GoRoute(
+        path: signupMainScreen,
+        name: 'signupMainScreen',
+        builder: (BuildContext context, GoRouterState state) => const SignupMainScreen(),
+      ),
+
 
     ],
   );

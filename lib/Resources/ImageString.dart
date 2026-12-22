@@ -9,6 +9,8 @@ class ImageString{
   /// Auth
   static const String  LoginPicSecond = 'Assets/Images/Auth/LoginPicSecond.png';
   static const String  loginDialogPic = 'Assets/Images/Auth/LoginDialogPic.png';
+  static const String  appleIcon = 'Assets/Images/Auth/AppleIcon.png';
+  static const String  googleIcon = 'Assets/Images/Auth/GoogleIcon.png';
 
 
 

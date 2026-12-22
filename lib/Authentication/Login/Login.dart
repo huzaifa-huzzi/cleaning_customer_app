@@ -244,6 +244,7 @@ class _LoginScreenState extends State<LoginScreen> {
                               ),
                               GestureDetector(
                                 onTap: () {
+                                  context.push(Routes.signupOnboarding);
                                 },
                                 child: Text(
                                   TextString.createAccountButtonSecond,

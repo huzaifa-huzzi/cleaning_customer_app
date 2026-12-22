@@ -10,6 +10,18 @@ class AuthenticationController extends GetxController {
   final TextEditingController newPasswordController = TextEditingController();
   final TextEditingController confirmPasswordController = TextEditingController();
 
+  final GlobalKey<FormState> signupFormKey = GlobalKey<FormState>();
+  final TextEditingController fullNameController = TextEditingController();
+  final TextEditingController signupEmailController = TextEditingController();
+  final TextEditingController signupPasswordController = TextEditingController();
+
+  final RxBool isSignupPasswordHidden = true.obs;
+  final RxBool agreeToTerms = false.obs;
+
+  void toggleSignupPasswordVisibility() {
+    isSignupPasswordHidden.value = !isSignupPasswordHidden.value;
+  }
+
   final RxBool isPasswordHidden = true.obs;
   final RxBool rememberMe = false.obs;
   final RxBool isConfirmPasswordHidden = true.obs;
@@ -36,6 +48,20 @@ class AuthenticationController extends GetxController {
   void onClose() {
     emailController.dispose();
     passwordController.dispose();
+    emailController.dispose();
+    passwordController.dispose();
+    fullNameController.dispose();
+    signupEmailController.dispose();
+    signupPasswordController.dispose();
+    newPasswordController.dispose();
+    confirmPasswordController.dispose();
+    forgotPasswordEmailController.dispose();
+    for (final c in otpControllers) {
+      c.dispose();
+    }
+    for (final f in otpFocusNodes) {
+      f.dispose();
+    }
     super.onClose();
   }
 }
