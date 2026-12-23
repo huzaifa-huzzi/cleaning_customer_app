@@ -15,7 +15,6 @@ class SignupMainScreen extends StatefulWidget {
   @override
   State<SignupMainScreen> createState() => _SignupMainScreenState();
 }
-
 class _SignupMainScreenState extends State<SignupMainScreen> {
   final AuthenticationController controller = Get.put(AuthenticationController());
 
